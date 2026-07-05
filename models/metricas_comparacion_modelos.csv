@@ -1,0 +1,3 @@
+modelo,accuracy,random_state,variables
+Random Forest,0.6681,24,"id_camara, hora, dia_semana, es_laboral, mes"
+Regresión Logística,0.5128,24,"id_camara, hora, dia_semana, es_laboral, mes"
